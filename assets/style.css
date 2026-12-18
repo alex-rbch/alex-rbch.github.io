@@ -87,9 +87,24 @@ h3 {
 
 /* Layout: an identity sidebar that stays put, beside one scrolling column. */
 .page {
+  --sidebar-width: clamp(280px, 26vw, 336px);
   display: grid;
-  grid-template-columns: clamp(280px, 26vw, 336px) minmax(0, 1fr);
+  grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
   min-height: 100vh;
+}
+
+/* Continue the sidebar and its divider past both ends during elastic scrolling. */
+@media screen and (min-width: 960px) {
+  .page::before {
+    content: "";
+    position: fixed;
+    inset: -100vh auto -100vh 0;
+    width: var(--sidebar-width);
+    background: var(--paper-shade);
+    border-right: 1px solid var(--rule);
+    z-index: -1;
+    pointer-events: none;
+  }
 }
 
 .sidebar {
