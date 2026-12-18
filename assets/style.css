@@ -87,9 +87,8 @@ h3 {
 
 /* Layout: an identity sidebar that stays put, beside one scrolling column. */
 .page {
-  --sidebar: 304px;
   display: grid;
-  grid-template-columns: var(--sidebar) minmax(0, 1fr);
+  grid-template-columns: clamp(280px, 26vw, 336px) minmax(0, 1fr);
   min-height: 100vh;
 }
 
@@ -113,8 +112,8 @@ h3 {
 }
 
 .content {
-  /* Leave 5vw on each side until the column reaches its maximum width. */
-  width: min(100% - 10vw, 928px);
+  /* Keep at least 48px on either side of the text. */
+  width: min(100% - 96px, 928px);
   margin-inline: auto;
   padding-top: 56px;
 }
@@ -162,7 +161,7 @@ h3 {
 .headshot {
   display: block;
   flex: none;
-  width: clamp(152px, 25vh, 216px);
+  width: clamp(136px, 25vh, 216px);
   height: auto;
   aspect-ratio: 1;
   border-radius: 50%;
@@ -171,16 +170,13 @@ h3 {
   box-shadow: 0 0 0 1px var(--rule-strong);
 }
 
-/* Sidebar margins are tuned to the visible gap between glyphs, not between
-   boxes: line-height and the icons' 40px hit areas add space of their own.
-   Visible gaps: photo > 28 > name > 14 > role > 10 > affiliation > 20 >
-   icons (they belong with the name block), then --group-gap before the
-   menu, which is a separate group; 23 between menu items. */
+/* Line height and the clickable area around each icon contribute to the
+   visible spacing between the portrait, name, links and section menu. */
 .name {
   margin-top: 25px;
   font-family: var(--font-display);
   font-weight: 500;
-  font-size: 23px;
+  font-size: 24px;
   line-height: 1.2;
   letter-spacing: -0.02em;
   white-space: nowrap;
@@ -549,25 +545,41 @@ h3 a:focus-visible {
   }
 }
 
-/* Narrower desktop windows: a slimmer sidebar. */
-@media (max-width: 1199px) {
-  .page {
-    --sidebar: 280px;
+/* Let the portrait and profile links grow with the wider sidebar. */
+@media screen and (min-width: 1200px) {
+  .headshot {
+    width: clamp(136px, 27vh, 232px);
   }
 
+  .profile-links {
+    gap: 7px;
+  }
+
+  .profile-links a {
+    width: 44px;
+    height: 44px;
+  }
+
+  .profile-links .icon {
+    width: 23px;
+    height: 23px;
+  }
+
+  .section-nav a {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 960px) and (max-width: 1199px) {
   .name {
     font-size: 21px;
   }
 }
 
 /* Short windows: tighten the sidebar so the section menu still fits. */
-@media (min-width: 960px) and (max-height: 720px) {
+@media (min-width: 960px) and (max-height: 640px) {
   .sidebar {
     padding-block: 32px 24px;
-  }
-
-  .headshot {
-    width: 136px;
   }
 
   .name {
@@ -600,7 +612,6 @@ h3 a:focus-visible {
 
   .name {
     margin-top: 18px;
-    font-size: 24px;
   }
 
   .section-nav {
