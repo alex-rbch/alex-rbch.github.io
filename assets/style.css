@@ -93,17 +93,33 @@ h3 {
   min-height: 100vh;
 }
 
-/* Continue the sidebar and its divider past both ends during elastic scrolling. */
-@media screen and (min-width: 960px) {
+/* Elastic scrolling reveals this backdrop behind the page. */
+@media screen {
   .page::before {
     content: "";
     position: fixed;
-    inset: -100vh auto -100vh 0;
-    width: var(--sidebar-width);
     background: var(--paper-shade);
-    border-right: 1px solid var(--rule);
     z-index: -1;
     pointer-events: none;
+  }
+}
+
+@media screen and (min-width: 960px) {
+  .page::before {
+    inset: -100vh auto -100vh 0;
+    width: var(--sidebar-width);
+    border-right: 1px solid var(--rule);
+  }
+}
+
+/* On narrow screens, only the top edge should reveal the green header color. */
+@media screen and (max-width: 959px) {
+  .page {
+    background: var(--paper);
+  }
+
+  .page::before {
+    inset: -100vh 0 50%;
   }
 }
 
