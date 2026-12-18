@@ -86,9 +86,6 @@ h3 {
 }
 
 /* Layout: an identity sidebar that stays put, beside one scrolling column. */
-/* One typeface (Inter) throughout, so hierarchy comes from size and weight:
-   name 23/500, section headings 22/600, paper titles 17/450, body 16,
-   secondary 14. Spacing uses 4, 8, 12, 16, 24, 48, 56. */
 .page {
   --sidebar: 304px;
   display: grid;
@@ -116,7 +113,8 @@ h3 {
 }
 
 .content {
-  width: min(100% - clamp(48px, 10vw, 144px), 760px);
+  /* Leave 5vw on each side until the column reaches its maximum width. */
+  width: min(100% - 10vw, 928px);
   margin-inline: auto;
   padding-top: 56px;
 }
@@ -529,6 +527,26 @@ h3 a:focus-visible {
 .footer-links a:hover,
 .footer-links a:focus-visible {
   text-decoration-line: underline;
+}
+
+/* Keep lines readable as the content column widens. */
+@media screen and (min-width: 1280px) {
+  .lede,
+  .background {
+    font-size: min(1.32vw, 18px);
+    line-height: 1.6;
+  }
+
+  .recent-item p,
+  .authors,
+  .venue {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  h3 {
+    font-size: 18px;
+  }
 }
 
 /* Narrower desktop windows: a slimmer sidebar. */
