@@ -5,15 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f4efe8">
     <title>Alexander Ryabchenko</title>
-    <meta name="description" content="Alexander Ryabchenko is a first-year PhD student at the University of Toronto, working on the mathematical foundations of machine learning.">
+    <meta name="description" content="Alexander Ryabchenko is a first-year PhD student at the University of Toronto, working on the statistical and computational foundations of machine learning.">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Alexander Ryabchenko">
     <meta property="og:description" content="First-year PhD student at the University of Toronto. Research, recent updates, and publications.">
     <!-- Replace with the final public URL and uncomment before publishing. -->
     <!-- <link rel="canonical" href="https://example.com/"> -->
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="preload" href="assets/fonts/newsreader-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/palette.css">
     <link rel="stylesheet" href="assets/style.css">
     <script src="assets/theme.js" defer></script>
@@ -22,189 +21,245 @@
     <a class="skip-link" href="#content">Skip to content</a>
 
     <div class="page">
-      <header class="hero">
-        <div class="identity">
-          <h1 class="name">Alexander Ryabchenko</h1>
-          <nav aria-label="Profiles and contact">
-            <ul class="link-list profile-links">
-              <li><a href="https://scholar.google.com/citations?user=hQ6XzGUAAAAJ&amp;hl=en">Google Scholar</a></li>
-              <li><a href="https://github.com/alex-rbch">GitHub</a></li>
-              <li><a href="https://www.linkedin.com/in/alexrbch">LinkedIn</a></li>
-              <li><a href="mailto:alex.rbch.research@gmail.com">Email</a></li>
-            </ul>
-          </nav>
-        </div>
-        <a class="cv-link" href="CV_Alex.pdf" target="_blank" rel="noopener noreferrer">Download CV</a>
+      <header class="sidebar">
+        <img class="headshot" src="assets/headshot.jpg" alt="Portrait of Alexander Ryabchenko" width="720" height="886" fetchpriority="high">
+        <h1 class="name">Alexander Ryabchenko</h1>
+        <p class="role">PhD Student</p>
+        <p class="affiliation">University of Toronto<br>Vector Institute</p>
+        <nav aria-label="Profiles and contact">
+          <ul class="profile-links">
+            <li>
+              <a href="https://scholar.google.com/citations?user=hQ6XzGUAAAAJ&amp;hl=en" title="Google Scholar">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m1.5 9 10.5-5 10.5 5L12 14zM5.5 11v5.8c3.5 3 9.5 3 13 0V11M22.5 9v7"/>
+                </svg>
+                <span class="visually-hidden">Google Scholar</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/alex-rbch" title="GitHub">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M9 21.5v-3c-4 1.2-4-2.2-5.7-2.7M15 21.5v-3.8a3.4 3.4 0 0 0-1-2.7c3.6-.4 6.6-1.8 6.6-6.1a5 5 0 0 0-1.4-3.5 4.9 4.9 0 0 0-.1-3.6c-1.7 0-3.6 1.3-4.1 1.7a14 14 0 0 0-6 0C8.5 3.1 6.6 1.8 4.9 1.8a4.9 4.9 0 0 0-.1 3.6 5 5 0 0 0-1.4 3.5C3.4 13.2 6.4 14.6 10 15a3.4 3.4 0 0 0-1 2.7v.8"/>
+                </svg>
+                <span class="visually-hidden">GitHub</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/alexrbch" title="LinkedIn">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="2.5"/>
+                  <path d="M7.5 10.5v6.4M7.5 7.5v.2M11.5 16.9v-6.4m0 2.8c0-3.7 5.1-4.2 5.1 0v3.6" stroke-width="2.1"/>
+                </svg>
+                <span class="visually-hidden">LinkedIn</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:alex.rbch.research@gmail.com" title="Email">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="2.5" y="4.5" width="19" height="15" rx="2"/>
+                  <path d="m3.5 6 8.5 7 8.5-7"/>
+                </svg>
+                <span class="visually-hidden">Email</span>
+              </a>
+            </li>
+            <li>
+              <a href="CV_Alex.pdf" target="_blank" rel="noopener noreferrer" title="Download CV">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M15 3H5.5A2.5 2.5 0 0 0 3 5.5v13A2.5 2.5 0 0 0 5.5 21h13a2.5 2.5 0 0 0 2.5-2.5V9z"/>
+                  <path d="M15 3v6h6z" fill="currentColor" stroke-width="1.2"/>
+                  <path d="M10.6 12.3a2.6 3.3 0 1 0 0 4.7M12.5 11.35l2.75 6.6 2.75-6.6" stroke-width="1.9"/>
+                </svg>
+                <span class="visually-hidden">Download CV</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="section-nav" aria-label="Sections">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#news">News</a></li>
+            <li><a href="#publications">Publications</a></li>
+            <li><a href="#preprints">Preprints</a></li>
+            <li><a href="#teaching">Teaching</a></li>
+          </ul>
+        </nav>
       </header>
 
-      <main id="content">
-        <div class="overview">
-          <img class="headshot" src="assets/headshot.png" alt="Portrait of Alexander Ryabchenko" width="1131" height="1391" fetchpriority="high">
-          <section class="recent" aria-labelledby="recent-heading">
-            <div class="recent-heading">
-              <h2 id="recent-heading">Recent</h2>
-              <span class="scroll-hint" id="recent-scroll-hint">Scroll for more <span aria-hidden="true">↓</span></span>
+      <div class="content">
+        <main id="content">
+          <section class="about" id="about" aria-labelledby="about-heading">
+            <div class="section-heading">
+              <h2 id="about-heading">About Me</h2>
             </div>
-            <div class="recent-scroll" role="region" aria-label="Recent updates" aria-describedby="recent-scroll-hint" tabindex="0">
-              <ul class="recent-list">
-                <li class="recent-item">
-                  <time datetime="2026-12">Dec 2026</time>
-                  <p>New publication: <cite><a href="https://arxiv.org/abs/2609.33888">Vanilla Policy Optimization Is Both Optimal and Differentially Private for Stochastic Contextual Bandits</a></cite> to appear at ICLR 2027 in San Francisco, USA.</p>
-                  <span class="entry-type">paper</span>
-                </li>
-                <li class="recent-item">
-                  <time datetime="2026-11">Nov 2026</time>
-                  <p>New preprint: <cite><a href="https://arxiv.org/abs/2611.07773">Optimal Learning in Games with Arbitrary Delays: Best-of-Both-Worlds for Self-Play and Adversarial Opponents</a></cite>.</p>
-                  <span class="entry-type">paper</span>
-                </li>
-                <li class="recent-item">
-                  <time datetime="2026-09">Sep 2026</time>
-                  <p>New publications: Three papers to appear at NeurIPS 2026 in Sydney, Australia.</p>
-                  <span class="entry-type">paper</span>
-                </li>
-                <li class="recent-item">
-                  <time datetime="2026-08">Aug 2026</time>
-                  <p>Started my PhD in Statistical Sciences at the University of Toronto.</p>
-                  <span class="entry-type">life</span>
-                </li>
-                <li class="recent-item">
-                  <time datetime="2026-07">Jul 2026</time>
-                  <p>Presented <cite><a href="https://icml.cc/virtual/2026/poster/62118">Reinforcement Learning with Action-Triggered Observations</a></cite> at ICML 2026 in Seoul, Korea.</p>
-                  <span class="entry-type">paper</span>
-                </li>
-                <li class="recent-item">
-                  <time datetime="2025-07">Jul 2025</time>
-                  <p>Featured in <a href="https://thelogic.co/news/special-report/top-prospects-leading-innovators-class-of-2025/">The Logic’s Top Prospects 2025</a>.</p>
-                  <span class="entry-type">life</span>
-                </li>
-                <li class="recent-item">
-                  <time datetime="2025-07">Jul 2025</time>
-                  <p>Presented my first paper, <cite><a href="https://proceedings.mlr.press/v291/ryabchenko25a.html">Capacity-Constrained Online Learning with Delays</a></cite>, at COLT 2025 in Lyon, France.</p>
-                  <span class="entry-type">paper</span>
-                </li>
-                <li class="recent-item">
-                  <time datetime="2025-05">May 2025</time>
-                  <p>Graduated from the University of Toronto and received the <a href="https://www.gg.ca/en/honours/recipients/116-123443">Governor General’s Silver Medal</a>.</p>
-                  <span class="entry-type">life</span>
-                </li>
-              </ul>
+            <div class="introduction">
+              <p class="lede">I am a first-year PhD student at the University of Toronto, advised by <a class="advisor" href="https://www.cs.toronto.edu/~erdogdu/">Murat Erdogdu</a>, <a class="advisor" href="https://mouwenlong.github.io/">Wenlong Mou</a>, and <a class="advisor" href="https://utstat.toronto.edu/stanislav/">Stanislav Volgushev</a>. My research interests are broadly in the statistical and computational foundations of machine learning, especially learning with limited data, memory, or&nbsp;compute.</p>
+              <p class="background">Before starting my PhD, I studied mathematics and computer science at the University of Toronto and did research at the <a href="https://vectorinstitute.ai/">Vector Institute</a>, where I worked with <a href="https://danroy.org/">Daniel Roy</a> and <a href="https://www.idanattias.com/">Idan&nbsp;Attias</a>.</p>
             </div>
           </section>
-        </div>
 
-        <div class="introduction">
-          <p class="lede">I am a first-year PhD student at the University of Toronto, grateful to be advised by <a class="advisor" href="https://www.cs.toronto.edu/~erdogdu/">Murat Erdogdu</a>, <a class="advisor" href="https://mouwenlong.github.io/">Wenlong Mou</a>, and <a class="advisor" href="https://utstat.toronto.edu/stanislav/">Stanislav Volgushev</a>. My research interests are broadly in the mathematical foundations of machine learning, especially learning and decision-making with limited feedback, memory, or compute.</p>
-          <p class="background">Before starting my PhD, I studied mathematics and computer science at the University of Toronto and did research at the <a href="https://vectorinstitute.ai/">Vector Institute</a>, where I had the pleasure of working with <a href="https://danroy.org/">Daniel Roy</a> and <a href="https://www.idanattias.com/">Idan Attias</a>.</p>
-        </div>
+          <section class="recent" id="news" aria-labelledby="recent-heading">
+            <div class="section-heading">
+              <h2 id="recent-heading">Recent News and Activities</h2>
+            </div>
+            <ul class="recent-list">
+              <li class="recent-item">
+                <time datetime="2026-12">Dec 2026</time>
+                <p>New publication: <cite><a href="https://arxiv.org/abs/2609.33888">Vanilla Policy Optimization Is Both Optimal and Differentially Private for Stochastic Contextual Bandits</a></cite> to appear at ICLR 2027.</p>
+              </li>
+              <li class="recent-item">
+                <time datetime="2026-10">Oct 2026</time>
+                <p>Three papers accepted to NeurIPS 2026.</p>
+              </li>
+              <li class="recent-item">
+                <time datetime="2026-09">Sep 2026</time>
+                <p>Started my PhD in Statistical Sciences at the University of Toronto.</p>
+              </li>
+              <li class="recent-item">
+                <time datetime="2026-07">Jul 2026</time>
+                <p>Presented <cite><a href="https://icml.cc/virtual/2026/poster/62118">Reinforcement Learning with Action-Triggered Observations</a></cite> at ICML 2026.</p>
+              </li>
+              <li class="recent-item">
+                <time datetime="2025-07">Jul 2025</time>
+                <p>Featured in <a href="https://thelogic.co/news/special-report/top-prospects-leading-innovators-class-of-2025/">The Logic’s Top Prospects 2025</a>.</p>
+              </li>
+              <li class="recent-item">
+                <time datetime="2025-07">Jul 2025</time>
+                <p>Presented my first paper, <cite><a href="https://proceedings.mlr.press/v291/ryabchenko25a.html">Capacity-Constrained Online Learning with Delays</a></cite>, at COLT 2025.</p>
+              </li>
+              <li class="recent-item">
+                <time datetime="2025-05">May 2025</time>
+                <p>Finished my bachelor’s at the University of Toronto and received the <a href="https://www.gg.ca/en/honours/recipients/116-123443">Governor General’s Silver Medal</a>.</p>
+              </li>
+            </ul>
+          </section>
 
-        <aside class="currently" aria-labelledby="currently-label">
-          <p class="annotation" id="currently-label">currently thinking about</p>
-          <p class="current-thought">How far can we push pretrained models?</p>
-          <p class="current-detail">optimal compute allocation in post-training and inference, and the onset of diminishing returns</p>
-        </aside>
+          <section class="publications" id="publications" aria-labelledby="publications-heading">
+            <div class="section-heading">
+              <h2 id="publications-heading">Publications</h2>
+            </div>
+            <ol class="publication-list">
+              <li class="publication">
+                <article aria-labelledby="publication-vanilla-policy-optimization">
+                  <h3 id="publication-vanilla-policy-optimization"><a href="https://arxiv.org/pdf/2609.33888">Vanilla Policy Optimization Is Both Optimal and Differentially Private for Stochastic Contextual Bandits</a></h3>
+                  <p class="authors">Idan Attias*, Orin Levy*, <span class="author-self">Alexander Ryabchenko*</span>, Yishay Mansour, Uri Stemmer</p>
+                  <p class="venue">To appear, <em>International Conference on Learning Representations</em> (ICLR), <time datetime="2027">2027</time>.</p>
+                  <ul class="link-list publication-links" aria-label="Links for Vanilla Policy Optimization Is Both Optimal and Differentially Private for Stochastic Contextual Bandits">
+                    <li><a href="https://arxiv.org/abs/2609.33888">arXiv:2609.33888</a></li>
+                    <li><a href="https://openreview.net/forum?id=Zg9n4ZJAHg">OpenReview</a></li>
+                    <li><a href="https://github.com/alex-rbch/private-contextual-bandits">Code</a></li>
+                  </ul>
+                </article>
+              </li>
+              <li class="publication">
+                <article aria-labelledby="publication-directional-hints">
+                  <h3 id="publication-directional-hints"><a href="https://arxiv.org/pdf/2609.08277">Adaptively Incorporating Directional Hints into Zeroth-Order Optimization</a></h3>
+                  <p class="authors"><span class="author-self">Alexander Ryabchenko</span>, Jian Qian, Wenlong Mou</p>
+                  <p class="venue"><em>Advances in Neural Information Processing Systems</em> (NeurIPS), <time datetime="2026">2026</time>.</p>
+                  <ul class="link-list publication-links" aria-label="Links for Adaptively Incorporating Directional Hints into Zeroth-Order Optimization">
+                    <li><a href="https://arxiv.org/abs/2609.08277">arXiv:2609.08277</a></li>
+                    <li><a href="https://github.com/alex-rbch/cv-zod">Code</a></li>
+                  </ul>
+                </article>
+              </li>
+              <li class="publication">
+                <article aria-labelledby="publication-capacity-oco">
+                  <h3 id="publication-capacity-oco"><a href="https://arxiv.org/pdf/2606.11711">Capacity-Constrained Online Convex Optimization with Delayed Feedback</a></h3>
+                  <p class="authors"><span class="author-self">Alexander Ryabchenko</span>, Idan Attias, Daniel M. Roy</p>
+                  <p class="venue"><em>Advances in Neural Information Processing Systems</em> (NeurIPS), <time datetime="2026">2026</time>.</p>
+                  <ul class="link-list publication-links" aria-label="Links for Capacity-Constrained Online Convex Optimization with Delayed Feedback">
+                    <li><a href="https://arxiv.org/abs/2606.11711">arXiv:2606.11711</a></li>
+                    <li><a href="https://github.com/alex-rbch/cc-oco">Code</a></li>
+                  </ul>
+                </article>
+              </li>
+              <li class="publication">
+                <article aria-labelledby="publication-reduction">
+                  <h3 id="publication-reduction"><a href="https://arxiv.org/pdf/2602.02634">A Reduction from Delayed to Immediate Feedback for Online Convex Optimization</a></h3>
+                  <p class="authors"><span class="author-self">Alexander Ryabchenko</span>, Idan Attias, Daniel M. Roy</p>
+                  <p class="venue"><em>Advances in Neural Information Processing Systems</em> (NeurIPS), <time datetime="2026">2026</time>.</p>
+                  <ul class="link-list publication-links" aria-label="Links for A Reduction from Delayed to Immediate Feedback for Online Convex Optimization">
+                    <li><a href="https://arxiv.org/abs/2602.02634">arXiv:2602.02634</a></li>
+                  </ul>
+                </article>
+              </li>
+              <li class="publication">
+                <article aria-labelledby="publication-rl">
+                  <h3 id="publication-rl"><a href="https://arxiv.org/pdf/2510.02149">Reinforcement Learning with Action-Triggered Observations</a></h3>
+                  <p class="authors"><span class="author-self">Alexander Ryabchenko</span>, Wenlong Mou</p>
+                  <p class="venue"><em>International Conference on Machine Learning</em> (ICML), <time datetime="2026">2026</time>.</p>
+                  <ul class="link-list publication-links" aria-label="Links for Reinforcement Learning with Action-Triggered Observations">
+                    <li><a href="https://arxiv.org/abs/2510.02149">arXiv:2510.02149</a></li>
+                    <li><a href="https://proceedings.mlr.press/v306/ryabchenko26a.html">Proceedings</a></li>
+                  </ul>
+                </article>
+              </li>
+              <li class="publication">
+                <article aria-labelledby="publication-capacity-delays">
+                  <h3 id="publication-capacity-delays"><a href="https://arxiv.org/pdf/2503.19856">Capacity-Constrained Online Learning with Delays: Scheduling Frameworks and Regret Trade-offs</a></h3>
+                  <p class="authors"><span class="author-self">Alexander Ryabchenko</span>, Idan Attias, Daniel M. Roy</p>
+                  <p class="venue"><em>Conference on Learning Theory</em> (COLT), <time datetime="2025">2025</time>.</p>
+                  <ul class="link-list publication-links" aria-label="Links for Capacity-Constrained Online Learning with Delays: Scheduling Frameworks and Regret Trade-offs">
+                    <li><a href="https://arxiv.org/abs/2503.19856">arXiv:2503.19856</a></li>
+                    <li><a href="https://proceedings.mlr.press/v291/ryabchenko25a.html">Proceedings</a></li>
+                  </ul>
+                </article>
+              </li>
+            </ol>
+          </section>
 
-        <section class="publications section" aria-labelledby="publications-heading">
-          <div class="section-heading">
-            <h2 id="publications-heading">Publications</h2>
-          </div>
-          <ol class="publication-list">
-            <li class="publication">
-              <article aria-labelledby="publication-vanilla-policy-optimization">
-                <h3 id="publication-vanilla-policy-optimization">Vanilla Policy Optimization Is Both Optimal and Differentially Private for Stochastic Contextual Bandits</h3>
-                <p class="authors">Idan Attias*, Orin Levy*, <span class="author-self">Alexander Ryabchenko*</span>, Yishay Mansour, Uri Stemmer</p>
-                <p class="venue">To appear, <em>International Conference on Learning Representations</em> (ICLR), <time datetime="2027">2027</time>.</p>
-                <ul class="link-list publication-links" aria-label="Links for Vanilla Policy Optimization Is Both Optimal and Differentially Private for Stochastic Contextual Bandits">
-                  <li><a href="https://arxiv.org/abs/2609.33888">arXiv:2609.33888</a></li>
-                  <li><a href="https://openreview.net/forum?id=Zg9n4ZJAHg">OpenReview</a></li>
-                  <li><a href="https://github.com/alex-rbch/private-contextual-bandits">Code</a></li>
-                </ul>
-              </article>
-            </li>
-            <li class="publication">
-              <article aria-labelledby="publication-directional-hints">
-                <h3 id="publication-directional-hints">Adaptively Incorporating Directional Hints into Zeroth-Order Optimization</h3>
-                <p class="authors"><span class="author-self">Alexander Ryabchenko</span>, Jian Qian, Wenlong Mou</p>
-                <p class="venue"><em>Advances in Neural Information Processing Systems</em> (NeurIPS), <time datetime="2026">2026</time>.</p>
-                <ul class="link-list publication-links" aria-label="Links for Adaptively Incorporating Directional Hints into Zeroth-Order Optimization">
-                  <li><a href="https://arxiv.org/abs/2609.08277">arXiv:2609.08277</a></li>
-                  <li><a href="https://github.com/alex-rbch/cv-zod">Code</a></li>
-                </ul>
-              </article>
-            </li>
-            <li class="publication">
-              <article aria-labelledby="publication-capacity-oco">
-                <h3 id="publication-capacity-oco">Capacity-Constrained Online Convex Optimization with Delayed Feedback</h3>
-                <p class="authors"><span class="author-self">Alexander Ryabchenko</span>, Idan Attias, Daniel M. Roy</p>
-                <p class="venue"><em>Advances in Neural Information Processing Systems</em> (NeurIPS), <time datetime="2026">2026</time>.</p>
-                <ul class="link-list publication-links" aria-label="Links for Capacity-Constrained Online Convex Optimization with Delayed Feedback">
-                  <li><a href="https://arxiv.org/abs/2606.11711">arXiv:2606.11711</a></li>
-                  <li><a href="https://github.com/alex-rbch/cc-oco">Code</a></li>
-                </ul>
-              </article>
-            </li>
-            <li class="publication">
-              <article aria-labelledby="publication-reduction">
-                <h3 id="publication-reduction">A Reduction from Delayed to Immediate Feedback for Online Convex Optimization</h3>
-                <p class="authors"><span class="author-self">Alexander Ryabchenko</span>, Idan Attias, Daniel M. Roy</p>
-                <p class="venue"><em>Advances in Neural Information Processing Systems</em> (NeurIPS), <time datetime="2026">2026</time>.</p>
-                <ul class="link-list publication-links" aria-label="Links for A Reduction from Delayed to Immediate Feedback for Online Convex Optimization">
-                  <li><a href="https://arxiv.org/abs/2602.02634">arXiv:2602.02634</a></li>
-                </ul>
-              </article>
-            </li>
-            <li class="publication">
-              <article aria-labelledby="publication-rl">
-                <h3 id="publication-rl">Reinforcement Learning with Action-Triggered Observations</h3>
-                <p class="authors"><span class="author-self">Alexander Ryabchenko</span>, Wenlong Mou</p>
-                <p class="venue"><em>International Conference on Machine Learning</em> (ICML), <time datetime="2026">2026</time>.</p>
-                <ul class="link-list publication-links" aria-label="Links for Reinforcement Learning with Action-Triggered Observations">
-                  <li><a href="https://arxiv.org/abs/2510.02149">arXiv:2510.02149</a></li>
-                  <li><a href="https://proceedings.mlr.press/v306/ryabchenko26a.html">Proceedings</a></li>
-                </ul>
-              </article>
-            </li>
-            <li class="publication">
-              <article aria-labelledby="publication-capacity-delays">
-                <h3 id="publication-capacity-delays">Capacity-Constrained Online Learning with Delays: Scheduling Frameworks and Regret Trade-offs</h3>
-                <p class="authors"><span class="author-self">Alexander Ryabchenko</span>, Idan Attias, Daniel M. Roy</p>
-                <p class="venue"><em>Conference on Learning Theory</em> (COLT), <time datetime="2025">2025</time>.</p>
-                <ul class="link-list publication-links" aria-label="Links for Capacity-Constrained Online Learning with Delays: Scheduling Frameworks and Regret Trade-offs">
-                  <li><a href="https://arxiv.org/abs/2503.19856">arXiv:2503.19856</a></li>
-                  <li><a href="https://proceedings.mlr.press/v291/ryabchenko25a.html">Proceedings</a></li>
-                </ul>
-              </article>
-            </li>
-          </ol>
-        </section>
+          <section class="preprints" id="preprints" aria-labelledby="preprints-heading">
+            <div class="section-heading">
+              <h2 id="preprints-heading">Preprints</h2>
+            </div>
+            <ol class="publication-list">
+              <li class="publication">
+                <article aria-labelledby="preprint-learning-games-delays">
+                  <h3 id="preprint-learning-games-delays"><a href="https://arxiv.org/pdf/2611.07773">Optimal Learning in Games with Arbitrary Delays: Best-of-Both-Worlds for Self-Play and Adversarial Opponents</a></h3>
+                  <p class="authors">Emmanuel Esposito*, Andrew Jacobsen*, Hao Qiu*, <span class="author-self">Alexander Ryabchenko*</span>, Mengxiao Zhang*</p>
+                  <ul class="link-list publication-links" aria-label="Links for Optimal Learning in Games with Arbitrary Delays: Best-of-Both-Worlds for Self-Play and Adversarial Opponents">
+                    <li><a href="https://arxiv.org/abs/2611.07773">arXiv:2611.07773</a></li>
+                  </ul>
+                </article>
+              </li>
+            </ol>
+          </section>
 
-        <section class="preprints section" aria-labelledby="preprints-heading">
-          <div class="section-heading">
-            <h2 id="preprints-heading">Preprints</h2>
-          </div>
-          <ol class="publication-list">
-            <li class="publication">
-              <article aria-labelledby="preprint-learning-games-delays">
-                <h3 id="preprint-learning-games-delays">Optimal Learning in Games with Arbitrary Delays: Best-of-Both-Worlds for Self-Play and Adversarial Opponents</h3>
-                <p class="authors">Emmanuel Esposito*, Andrew Jacobsen*, Hao Qiu*, <span class="author-self">Alexander Ryabchenko*</span>, Mengxiao Zhang*</p>
-                <ul class="link-list publication-links" aria-label="Links for Optimal Learning in Games with Arbitrary Delays: Best-of-Both-Worlds for Self-Play and Adversarial Opponents">
-                  <li><a href="https://arxiv.org/abs/2611.07773">arXiv:2611.07773</a></li>
-                </ul>
-              </article>
-            </li>
-          </ol>
-        </section>
-      </main>
+          <section class="teaching" id="teaching" aria-labelledby="teaching-heading">
+            <div class="section-heading">
+              <h2 id="teaching-heading">Teaching Assistantships</h2>
+              <p class="section-note">University of Toronto</p>
+            </div>
+            <ul class="course-list">
+              <li class="course">
+                <span class="course-code">CSC412/2506</span>
+                <span class="course-name">Probabilistic Learning and Reasoning</span>
+                <time class="course-term" datetime="2027">Winter 2027</time>
+              </li>
+              <li class="course">
+                <span class="course-code">CSC311</span>
+                <span class="course-name">Introduction to Machine Learning</span>
+                <time class="course-term" datetime="2025">Winter 2025</time>
+              </li>
+              <li class="course">
+                <span class="course-code">CSC363</span>
+                <span class="course-name">Computational Complexity and Computability</span>
+                <time class="course-term" datetime="2025">Winter 2025</time>
+              </li>
+            </ul>
+          </section>
+        </main>
 
-      <footer class="footer">
-        <ul class="link-list footer-links" aria-label="Profiles and contact">
-          <li><a href="https://scholar.google.com/citations?user=hQ6XzGUAAAAJ&amp;hl=en">Google Scholar</a></li>
-          <li><a href="https://github.com/alex-rbch">GitHub</a></li>
-          <li><a href="https://www.linkedin.com/in/alexrbch">LinkedIn</a></li>
-          <li><a href="CV_Alex.pdf" target="_blank" rel="noopener noreferrer">CV</a></li>
-          <li><a href="mailto:alex.rbch.research@gmail.com">Email</a></li>
-        </ul>
-        <p class="colophon">Built with Codex</p>
-      </footer>
+        <footer class="footer">
+          <ul class="link-list footer-links" aria-label="Profiles and contact">
+            <li><a href="https://scholar.google.com/citations?user=hQ6XzGUAAAAJ&amp;hl=en">Google Scholar</a></li>
+            <li><a href="https://github.com/alex-rbch">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/alexrbch">LinkedIn</a></li>
+            <li><a href="mailto:alex.rbch.research@gmail.com">Email</a></li>
+            <li><a href="CV_Alex.pdf" target="_blank" rel="noopener noreferrer">CV</a></li>
+          </ul>
+          <p class="colophon">Built with Claude Code</p>
+        </footer>
+      </div>
     </div>
   </body>
 </html>
