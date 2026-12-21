@@ -315,11 +315,18 @@ main > section + section {
   border-bottom: 1px solid var(--rule-strong);
 }
 
-/* A quiet qualifier at the right end of a section heading. */
+/* A quiet qualifier for a section heading. */
 .section-note {
   color: var(--ink-readable);
   font-size: 14px;
   line-height: 1.5;
+}
+
+.publications .section-note,
+.preprints .section-note {
+  flex-basis: 100%;
+  color: color-mix(in srgb, var(--ink-neutral) 82%, white);
+  font-size: 13px;
 }
 
 h2 {
