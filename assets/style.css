@@ -469,9 +469,37 @@ h2 {
   text-wrap: pretty;
 }
 
+/* Papers are numbered within each list, newest first, as in the CV: a small
+   number in a column of its own, flush with the section heading. Every
+   entry shares the list's two columns, so the number column is as wide as
+   the widest number, and wrapped titles and the lines under them stay
+   aligned. The column gap sets the space between number and title. */
+.publication-list {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 9px;
+  counter-reset: paper;
+}
+
 .publication {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: 1em minmax(0, 1fr);
+  grid-template-columns: subgrid;
+  column-gap: inherit;
+  align-items: baseline;
   padding-block: 14px;
   border-bottom: 1px solid var(--rule);
+  counter-increment: paper;
+}
+
+.publication::before {
+  content: counter(paper) ".";
+  color: var(--ink-readable);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: right;
 }
 
 .publication:last-child {
