@@ -260,6 +260,12 @@ h3 {
   stroke-linejoin: round;
 }
 
+/* Brand glyphs that are filled shapes rather than line drawings. */
+.icon-solid {
+  fill: currentColor;
+  stroke: none;
+}
+
 .profile-links .icon {
   width: 20px;
   height: 20px;
