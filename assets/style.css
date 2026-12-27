@@ -143,8 +143,10 @@ h3 {
 }
 
 .content {
-  /* Keep at least 48px on either side of the text. */
-  width: min(100% - 96px, 928px);
+  /* Keep at least 48px on either side of the text. The column grows until
+     the longest paper title fits on one line beside its number (about
+     957px at full size), plus a little to spare, and no further. */
+  width: min(100% - 96px, 976px);
   margin-inline: auto;
   padding-top: 56px;
 }
